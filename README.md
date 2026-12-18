@@ -1,0 +1,1 @@
+# Ev-Aletlerinin-Enerji-T-ketiminin-Makine-renmesi-ve-Yapay-Sinir-A-lar-ile-Tahmin-Edilmesi
