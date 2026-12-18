@@ -25,33 +25,18 @@ Kullanılan Modeller
 
 Projede altı farklı model değerlendirilmiştir:
 
-Model
-
-Açıklama
-
 Linear Regression
-
-Doğrusal regresyon
 
 Random Forest
 
-Rastgele orman regresyonu
-
 K-Nearest Neighbors (KNN)
-
-K-en yakın komşu regresyonu
 
 Support Vector Regression (SVR)
 
-Destek vektör regresyonu
-
 Multi-Layer Perceptron (MLP)
-
-Çok katmanlı algılayıcı yapay sinir ağı
 
 Long Short-Term Memory (LSTM)
 
-Zamansal bağımlılıkları öğrenebilen tekrarlayan sinir ağı
 
 Yöntem
 
